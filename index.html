@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="th">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#edf5ff">
+    <meta name="description" content="Task Weekly 2027 — visual sample">
+    <title>FocusOS · Task Weekly</title>
+    <link rel="icon" type="image/png" href="assets/focusos-mark.png">
+    <link rel="stylesheet" href="styles.css">
+    <script src="app.js" defer></script>
+  </head>
+  <body>
+    <div class="app-frame" id="appFrame">
+      <aside class="side-nav" aria-label="เมนูหลัก">
+        <button class="nav-toggle" id="navToggle" type="button" aria-label="ย่อเมนู" aria-expanded="true" title="ย่อเมนู">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m14.5 5-7 7 7 7"/></svg>
+        </button>
+
+        <a class="nav-brand" href="./" aria-label="FocusOS Task Weekly home">
+          <img class="nav-mark" src="assets/focusos-mark.png" alt="">
+          <span class="nav-title"><strong>FocusOS</strong><small>Task Weekly</small></span>
+        </a>
+
+        <nav class="tab-menu" aria-label="แท็บเมนู">
+          <div class="nav-section-label">WORK</div>
+          <button class="tab-button active" type="button" data-view="weekly" aria-current="page">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5H7a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V7a2 2 0 0 0-2-2h-2"/><rect x="9" y="3" width="6" height="4" rx="2"/><path d="m9 14 2 2 4-4"/></svg>
+            <span>Task Weekly</span>
+          </button>
+          <button class="tab-button" type="button" data-view="my-tasks">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12 4 4L19 6"/></svg>
+            <span>My Tasks</span>
+          </button>
+          <button class="tab-button" type="button" data-view="projects">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18M9 9v11"/></svg>
+            <span>Projects</span>
+          </button>
+
+          <div class="nav-section-label">OVERVIEW</div>
+          <button class="tab-button" type="button" data-view="timeline">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h8M3 12h14M3 18h18"/></svg>
+            <span>Master Timeline</span>
+          </button>
+          <button class="tab-button" type="button" data-view="calendar">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M7 3v4m10-4v4M3 10h18"/></svg>
+            <span>Master Calendar</span>
+          </button>
+          <button class="tab-button" type="button" data-view="time-off">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M7 3v4m10-4v4M3 10h18m5 5-3 3-2-2"/></svg>
+            <span>วันลา/วันหยุด</span>
+          </button>
+
+          <div class="nav-section-label">MANAGE</div>
+          <button class="tab-button" type="button" data-view="settings">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="m19.4 15 .1.1 1.4 1.1-1.4 2.4-1.7-.7a8 8 0 0 1-1.5.9l-.3 1.8h-2.8l-.3-1.8a8 8 0 0 1-1.5-.9l-1.7.7-1.4-2.4 1.4-1.1a7 7 0 0 1 0-1.8l-1.4-1.1 1.4-2.4 1.7.7a8 8 0 0 1 1.5-.9l.3-1.8h2.8l.3 1.8a8 8 0 0 1 1.5.9l1.7-.7 1.4 2.4-1.4 1.1a7 7 0 0 1 0 1.8Z"/></svg>
+            <span>Settings</span>
+          </button>
+        </nav>
+
+        <div class="side-note">
+          <span class="sample-dot"></span>
+          <span class="side-note-copy"><strong>Sample mode</strong><small>ยังไม่มีข้อมูลจริง</small></span>
+        </div>
+      </aside>
+
+      <main class="app-shell">
+        <header class="topbar">
+          <div class="system-line">
+            <div class="system-identity">
+              <span class="identity-logo"><img src="assets/focusos-mark.png" alt=""></span>
+              <div>
+                <div class="eyebrow">FOCUSOS · TASK WEEKLY 2027</div>
+                <h1 id="pageTitle">Task Weekly</h1>
+              </div>
+            </div>
+            <span class="connection-badge"><span aria-hidden="true"></span>Sample · ไม่เชื่อมต่อ Sheets</span>
+          </div>
+
+          <section class="greeting-card" aria-label="คำทักทาย">
+            <div>
+              <p class="greeting-kicker">สวัสดีค่ะ</p>
+              <h2 id="greetingTitle">เริ่มต้นสัปดาห์อย่างสบายใจ</h2>
+              <p id="greetingCopy">ตัวอย่างหน้าตาและเมนู — ไม่มีข้อมูลงานหรือทีมจริง</p>
+            </div>
+            <span class="greeting-symbol" aria-hidden="true">✦</span>
+          </section>
+        </header>
+
+        <div class="workspace">
+          <div class="workspace-heading">
+            <div>
+              <p class="eyebrow" id="sectionEyebrow">WORKSPACE</p>
+              <h2 id="sectionTitle">Task Weekly</h2>
+            </div>
+            <span class="week-chip"><span aria-hidden="true">◷</span> สัปดาห์ตัวอย่าง</span>
+          </div>
+
+          <nav class="view-tabs" id="weeklyTabs" aria-label="มุมมอง Task Weekly">
+            <button type="button" class="view-tab active" data-week-tab="overview" aria-pressed="true">Overview</button>
+            <button type="button" class="view-tab" data-week-tab="kanban" aria-pressed="false">Kanban</button>
+          </nav>
+
+          <section class="metrics" aria-label="สรุปตัวอย่าง">
+            <article class="metric-card"><span>All tasks</span><strong>—</strong><small>ไม่มีข้อมูลงาน</small></article>
+            <article class="metric-card"><span>To do</span><strong>—</strong><small>ยังไม่เชื่อมต่อ</small></article>
+            <article class="metric-card"><span>In review</span><strong>—</strong><small>ยังไม่เชื่อมต่อ</small></article>
+            <article class="metric-card metric-accent"><span>Priority</span><strong>—</strong><small>ไม่มีข้อมูลงาน</small></article>
+          </section>
+
+          <section class="demo-panel" id="demoPanel" aria-live="polite">
+            <div class="panel-heading">
+              <div>
+                <p class="eyebrow" id="panelEyebrow">WEEKLY OVERVIEW</p>
+                <h3 id="panelTitle">Weekly task board</h3>
+              </div>
+              <span class="empty-label">SAMPLE PREVIEW</span>
+            </div>
+            <div class="empty-state" id="emptyState">
+              <span class="empty-icon" aria-hidden="true">
+                <svg viewBox="0 0 48 48"><rect x="8" y="10" width="32" height="30" rx="5"/><path d="M16 6v8m16-8v8M8 19h32m-23 8 4 4 8-8"/></svg>
+              </span>
+              <h4 id="emptyTitle">ยังไม่มีข้อมูลงาน</h4>
+              <p id="emptyCopy">พื้นที่นี้เว้นว่างไว้สำหรับเชื่อมต่อ Google Sheets ในขั้นตอนถัดไป</p>
+              <span class="empty-footnote">หน้านี้เป็นเพียงตัวอย่างหน้าตา ไม่มีข้อมูลงานจริง</span>
+            </div>
+          </section>
+
+          <footer class="page-footer">
+            <span>FocusOS Task Weekly</span>
+            <span>Visual sample · Data connection pending</span>
+          </footer>
+        </div>
+      </main>
+    </div>
+  </body>
+</html>
