@@ -7,8 +7,8 @@
     <meta name="description" content="Task Weekly 2027 — visual sample">
     <title>FocusOS · Task Weekly</title>
     <link rel="icon" type="image/png" href="assets/focusos-mark.png">
-    <link rel="stylesheet" href="styles.css?v=wallpaper">
-    <script src="app.js?v=wallpaper" defer></script>
+    <link rel="stylesheet" href="styles.css?v=greeting">
+    <script src="app.js?v=greeting" defer></script>
   </head>
   <body>
     <div class="app-frame" id="appFrame">
@@ -90,11 +90,12 @@
             </div>
           </div>
 
-          <section class="greeting-card" aria-label="คำทักทาย">
+          <section class="greeting-card" id="greetingCard" aria-label="คำทักทาย">
             <div>
-              <p class="greeting-kicker">สวัสดีค่ะ</p>
-              <h2 id="greetingTitle">เริ่มต้นสัปดาห์อย่างสบายใจ</h2>
-              <p id="greetingCopy">ตัวอย่างหน้าตาและเมนู — ไม่มีข้อมูลงานหรือทีมจริง</p>
+              <p class="greeting-kicker" id="greetingPeriod"></p>
+              <h2 id="greetingTitle">สวัสดีค่ะ</h2>
+              <p id="greetingCopy"></p>
+              <p id="greetingNote"></p>
             </div>
             <span class="greeting-symbol" aria-hidden="true">✦</span>
           </section>
