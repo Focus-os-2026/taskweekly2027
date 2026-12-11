@@ -1,6 +1,6 @@
 # Task Weekly 2027
 
-This repository currently contains a data-free visual sample of the FocusOS Task Weekly interface. The page preserves the reference sidebar, navigation labels, icons, and soft-blue wallpaper; it does not connect to Google Sheets or include task, team, CSV, or credential data.
+This repository currently contains a data-free visual sample of the FocusOS Task Weekly interface. The page preserves the reference sidebar, navigation labels, icons, and original wallpaper collection; it does not connect to Google Sheets or include task, team, CSV, or credential data.
 
 ## GitHub Pages
 

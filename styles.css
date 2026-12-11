@@ -22,7 +22,7 @@ body {
   min-height: 100vh;
   margin: 0;
   color: var(--ink);
-  background: #edf5ff url("assets/focusos-soft-blue.png") center / cover fixed;
+  background: #edf5ff var(--wallpaper, url("assets/focusos-soft-blue.png")) center / cover fixed;
   font-size: 13px;
   line-height: 1.5;
 }
@@ -221,4 +221,28 @@ button:focus-visible, a:focus-visible { outline: 3px solid rgba(46, 212, 228, .8
 
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { scroll-behavior: auto !important; transition-duration: .01ms !important; }
+}
+
+.topbar-actions {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+.wallpaper-picker {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  color: #274360;
+  font-size: 0.8rem;
+  font-weight: 600;
+}
+.wallpaper-picker select {
+  padding: 6px 10px;
+  border: 1px solid #bdd3e7;
+  border-radius: 9px;
+  background: #fff;
+  color: inherit;
+  font: inherit;
 }

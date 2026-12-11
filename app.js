@@ -119,3 +119,37 @@ navToggle.addEventListener("click", () => {
   navToggle.setAttribute("aria-label", collapsed ? "ขยายเมนู" : "ย่อเมนู");
   navToggle.title = collapsed ? "ขยายเมนู" : "ย่อเมนู";
 });
+
+const wallpaperSelect = document.getElementById("wallpaperSelect");
+const wallpapers = new Map([
+  ["soft", "assets/focusos-soft-blue.png"],
+  ["sky", "assets/backgrounds/sky.webp"],
+  ["bright", "assets/backgrounds/bright.webp"],
+  ["dark", "assets/backgrounds/dark.webp"],
+  ["cloud", "assets/backgrounds/cloud.webp"],
+  ["white", "assets/backgrounds/white.webp"]
+]);
+const wallpaperStorageKey = "taskweekly2027-wallpaper";
+
+function applyWallpaper(choice) {
+  const selected = wallpapers.has(choice) ? choice : "soft";
+  const url = new URL(wallpapers.get(selected), document.baseURI);
+  document.documentElement.style.setProperty("--wallpaper", `url("${url.href}")`);
+  wallpaperSelect.value = selected;
+}
+
+let savedWallpaper;
+try {
+  savedWallpaper = localStorage.getItem(wallpaperStorageKey);
+} catch {
+  // Wallpaper selection still works without browser storage.
+}
+applyWallpaper(savedWallpaper);
+wallpaperSelect.addEventListener("change", () => {
+  applyWallpaper(wallpaperSelect.value);
+  try {
+    localStorage.setItem(wallpaperStorageKey, wallpaperSelect.value);
+  } catch {
+    // Keep the selected wallpaper for this page.
+  }
+});

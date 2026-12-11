@@ -7,8 +7,8 @@
     <meta name="description" content="Task Weekly 2027 — visual sample">
     <title>FocusOS · Task Weekly</title>
     <link rel="icon" type="image/png" href="assets/focusos-mark.png">
-    <link rel="stylesheet" href="styles.css">
-    <script src="app.js" defer></script>
+    <link rel="stylesheet" href="styles.css?v=wallpaper">
+    <script src="app.js?v=wallpaper" defer></script>
   </head>
   <body>
     <div class="app-frame" id="appFrame">
@@ -74,7 +74,20 @@
                 <h1 id="pageTitle">Task Weekly</h1>
               </div>
             </div>
-            <span class="connection-badge"><span aria-hidden="true"></span>Sample · ไม่เชื่อมต่อ Sheets</span>
+            <div class="topbar-actions">
+              <label class="wallpaper-picker">
+                <span>พื้นหลัง</span>
+                <select id="wallpaperSelect">
+                  <option value="soft">ฟ้าอ่อน</option>
+                  <option value="sky">ฟ้าท้องฟ้า</option>
+                  <option value="bright">ฟ้าสว่าง</option>
+                  <option value="dark">ฟ้าเข้ม</option>
+                  <option value="cloud">เมฆอ่อน</option>
+                  <option value="white">ขาว</option>
+                </select>
+              </label>
+              <span class="connection-badge"><span aria-hidden="true"></span>Sample · ไม่เชื่อมต่อ Sheets</span>
+            </div>
           </div>
 
           <section class="greeting-card" aria-label="คำทักทาย">
